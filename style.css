@@ -1,0 +1,815 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Cormorant Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    background-image: url('Western Images/background img.avif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+.bg-body-tertiary {
+    background-color: #E0E0E0 !important;
+}
+
+
+/* Header Section */
+.navbar {
+    box-shadow: rgba(33, 35, 38, 0.1) 0px 10px 10px -10px;
+}
+
+.navbar-nav {
+    text-align: center !important;
+    font-size: 1.2rem !important;
+}
+
+.nav-link {
+    margin-right: 0.7rem !important;
+}
+
+.brand-name {
+    position: relative;
+    top: -4px;
+    /* Adjust this value until it aligns perfectly */
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.btn {
+    outline: black !important;
+    border: black !important;
+    color: white;
+    background-color: black !important;
+}
+
+input[type="search"]:focus {
+    outline: black !important;
+    box-shadow: none !important;
+    border-color: #ccc !important;
+}
+
+.btn:hover {
+    background-color: #ccc !important;
+    color: black;
+}
+
+/* Index Thumbnail Video */
+
+.thumbnail video {
+    max-width: 100%;
+    margin-top: 50px;
+}
+
+.explore-thumbnail video {
+    max-width: 100%;
+    margin-top: 50px;
+}
+
+/* Index carousel slider images */
+
+.carousel-item {
+    height: 350px;
+    object-fit: cover;
+
+}
+
+.carousel-control-prev-icon {
+    color: black;
+}
+
+.description {
+    font-size: 1.2rem;
+}
+
+.small-heading {
+    font-size: 1.3rem;
+}
+
+.main-heading {
+    font-size: 2.4rem;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.6) !important;
+}
+
+.shop-btn {
+    width: 180px;
+    padding: 10px;
+    font-size: 1.3rem !important;
+}
+
+.h-100 {
+    height: 600px !important;
+}
+
+.h-100 img {
+    height: 450px;
+}
+
+
+.product-img {
+    height: 300px;
+    object-fit: cover;
+    margin-bottom: 0;
+}
+
+
+.card-body {
+    padding: 12px;
+}
+
+.card-title {
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+}
+
+.price {
+    font-size: 0.9rem;
+    margin-bottom: 0.4rem;
+}
+
+.card .btn {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+}
+
+
+.card {
+    border: 1px solid #eee;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+
+.contact-container {
+    padding: 0 20px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+@media (max-width: 900px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Contact Page Code */
+/* Contact Form */
+.contact-form {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    margin-top: 80px;
+
+}
+
+.contact-form h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #1c1c1c;
+    position: relative;
+}
+
+.contact-form h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: black;
+    border-radius: 2px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #555;
+}
+
+.input-group input,
+.input-group textarea,
+.input-group select {
+    width: 100%;
+    padding: 15px 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus {
+    border-color: black;
+    box-shadow: 0 0 0 3px rgba(255, 62, 108, 0.2);
+    outline: none;
+}
+
+.input-group textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.submit-btn {
+    background: black;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background: rgb(0, 0, 0);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(49, 47, 47, 0.3);
+}
+
+/* Contact Info */
+
+.contact-info {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    margin-top: 80px;
+}
+
+.contact-info h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #1c1c1c;
+    position: relative;
+}
+
+.contact-info h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: black;
+    border-radius: 2px;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.info-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    font-size: 20px;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.info-icon:hover {
+    color: white;
+    background-color: black;
+}
+
+.info-content h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #1c1c1c;
+}
+
+.info-content p {
+    color: #666;
+    line-height: 1.7;
+}
+
+.info-content a {
+    color: black;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.info-content a:hover {
+    color: black;
+    text-decoration: underline;
+}
+
+/* Map Section in Contact Page*/
+.map-section {
+    margin: 50px 0;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.map-section iframe {
+    width: 100%;
+    height: 450px;
+    border: none;
+    display: block;
+}
+
+/* Footer Code */
+footer,
+.contact-footer,
+.footer {
+    width: 100vw !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background-color: #E0E0E0;
+}
+
+
+/* Team Section in About Us */
+
+.team-section {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.team-section img {
+    object-fit: cover;
+    border: 4px solid #fff;
+}
+
+.team-section h5 {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+.team-section p {
+    font-size: 0.95rem;
+}
+
+/* Header Styles */
+.login-header {
+    background: #E0E0E0;
+    height: 250px;
+    color: black;
+    position: relative;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-header .logo {
+    font-size: 32px;
+    font-weight: 800;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.login-header .logo span {
+    color: black;
+}
+
+.login-header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.login-header p {
+    font-size: 18px;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+    max-width: 600px;
+}
+
+/* Login Container */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    padding: 40px 20px;
+    margin-top: 100px;
+}
+
+.login-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    transform: translateY(-50px);
+    margin-top: -50px;
+}
+
+.login-card h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #1c1c1c;
+    position: relative;
+}
+
+.login-card h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background: black;
+    border-radius: 2px;
+}
+
+.input-group {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: black;
+    box-shadow: 0 0 0 3px rgba(255, 62, 108, 0.2);
+    outline: none;
+}
+
+.input-group .password-container {
+    position: relative;
+    margin-top: 30px;
+    margin-left: -50px;
+
+}
+
+.input-group .password-container input {
+    padding-right: 50px;
+
+}
+
+.input-group .toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777;
+    cursor: pointer;
+}
+
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+}
+
+.remember input {
+    margin-right: 8px;
+    accent-color: black;
+}
+
+.forgot-password {
+    color: blue;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.forgot-password:hover {
+    color: rgb(103, 103, 237);
+    text-decoration: underline;
+}
+
+.login-btn {
+    background: black;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 25px;
+}
+
+.login-btn:hover {
+    background: black;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(41, 40, 40, 0.3);
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #eee;
+}
+
+.divider span {
+    padding: 0 15px;
+    color: #777;
+    font-size: 14px;
+}
+
+.social-login {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.social-btn.google {
+    color: #DB4437;
+}
+
+.social-btn.facebook {
+    color: #4267B2;
+}
+
+.social-btn.apple {
+    color: #000;
+}
+
+.signup-link {
+    color: #555;
+    margin-top: 20px;
+}
+
+.signup-link a {
+    color: blue;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.signup-link a:hover {
+    color: rgb(103, 103, 237);
+    text-decoration: underline;
+}
+
+/* Footer */
+.login-footer {
+    background: #E0E0E0;
+    color: black;
+    padding: 40px 0 20px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.login-footer .social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.login-footer .social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+    color: black;
+    font-size: 18px;
+}
+
+.login-footer .social-links a:hover {
+    background: black;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.login-footer .copyright {
+    font-size: 14px;
+    color: #777;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .login-header {
+        height: 200px;
+    }
+
+    .login-header h1 {
+        font-size: 26px;
+    }
+
+    .login-card {
+        padding: 30px;
+        transform: translateY(-30px);
+        margin-top: -30px;
+    }
+
+    .login-card h2 {
+        font-size: 24px;
+    }
+
+    .remember-forgot {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-header {
+        height: 180px;
+    }
+
+    .login-header h1 {
+        font-size: 22px;
+    }
+
+    .login-header p {
+        font-size: 16px;
+    }
+
+    .login-card {
+        padding: 25px 20px;
+        transform: translateY(-20px);
+        margin-top: -20px;
+    }
+}
+
+
+/* =========================================================
+   GLOBAL MAX-WIDTH LAYOUT + RESPONSIVENESS (NEWLY ADDED)
+   ========================================================= */
+
+/* Limit page width on large screens */
+.max-wrapper,
+.container,
+.container-fluid {
+    max-width: 1350px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Ensure inside sections also respect max width */
+section,
+header,
+nav,
+footer {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Thumbnail video responsiveness */
+.thumbnail video,
+.explore-thumbnail video {
+    border-radius: 12px;
+    width: 100%;
+    height: auto;
+}
+
+/* Carousel image responsiveness */
+.carousel-img,
+.carousel-item img {
+    width: 240px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Reduce sizes on mobile */
+@media (max-width: 768px) {
+    .carousel-img,
+    .carousel-item img {
+        width: 160px;
+        height: 230px;
+    }
+
+    .main-heading {
+        font-size: 1.8rem !important;
+    }
+
+    .description {
+        font-size: 1rem !important;
+    }
+
+    .shop-btn {
+        width: 150px !important;
+        font-size: 1rem !important;
+    }
+}
+
+/* Improve spacing across screens */
+section {
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+/* Ensure footer stays full width but centered inside */
+footer {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+/* Fix bootstrap nav overflow on small screens */
+@media (max-width: 992px) {
+    .navbar-nav {
+        text-align: center;
+        padding: 10px 0;
+        gap: 10px;
+    }
+
+    .navbar-collapse {
+        background: rgba(255, 255, 255, 0.9);
+        padding: 15px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+}
+
+/* Make About/Why Choose/Quote containers look premium */
+.about-box,
+.container.box {
+    background: #E8E8E8;
+    border-radius: 12px;
+    padding: 35px 20px;
+    margin-bottom: 40px;
+}

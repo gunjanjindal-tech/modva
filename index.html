@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MODVA</title>
+
+    <!-- favicon -->
+     
+    <link rel="shortcut icon" href="Western Images/modva-canva.png" type="image/x-icon">
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- aos -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER (OFF-WHITE, NO SIZE CHANGE) -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top shadow-sm">
+        <div class="container max-wrapper">
+            <a class="navbar-brand" href="index.html">
+                <span class="brand-name">MODVA</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+                <ul class="navbar-nav me-4 ms-4 text-center gap-lg-3">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="categories.html">Explore</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+                </ul>
+
+                <a href="login.html">
+                    <button class="btn btn-dark px-4">Log in</button>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO VIDEO -->
+    <section class="thumbnail mt-5 pt-4">
+        <div class="container max-wrapper">
+            <video src="Western Images/thumbnail.mp4" class="img-fluid rounded-3 w-100" autoplay muted loop></video>
+        </div>
+    </section>
+
+    <!-- CAROUSEL SECTION -->
+    <section class="text-center mt-5 mb-5 container max-wrapper" data-aos="zoom-in">
+        <h1>🖋️ “MODVA: Where Modern Meets Vogue”</h1>
+        <h4 class="text-muted">📌 Effortless western elegance, reimagined.</h4>
+
+        <div id="carouselExampleIndicators" class="carousel slide mt-5">
+            <div class="carousel-indicators">
+                <button type="button" class="active" data-bs-slide-to="0" data-bs-target="#carouselExampleIndicators"></button>
+                <button type="button" data-bs-slide-to="1" data-bs-target="#carouselExampleIndicators"></button>
+            </div>
+
+            <div class="carousel-inner p-2">
+                <!-- SLIDE 1 -->
+                <div class="carousel-item active">
+                    <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <img class="carousel-img"
+                            src="https://i.pinimg.com/736x/16/60/05/166005ee192a9c79409c3f8c6afa1f06.jpg">
+                        <img class="carousel-img"
+                            src="https://i.pinimg.com/736x/7a/76/27/7a7627650d2f6f87f73cf9cfb6a341bf.jpg">
+                        <img class="carousel-img"
+                            src="https://i.pinimg.com/736x/20/48/71/2048715468cdfdd6fe1e1cf95b643387.jpg">
+                        <img class="carousel-img"
+                            src="https://i.pinimg.com/736x/43/77/ad/4377ad82d23894ad35606c2df190eb34.jpg">
+                    </div>
+                </div>
+
+                <!-- SLIDE 2 -->
+                <div class="carousel-item">
+                    <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <img class="carousel-img"
+                            src="https://i.pinimg.com/736x/68/ab/30/68ab30d28e7ab0724743211fb65f304c.jpg">
+                        <img class="carousel-img"
+                            src="https://i.pinimg.com/736x/ba/56/88/ba5688e1a14ddd870e62a3f727c6be48.jpg">
+                        <img class="carousel-img"
+                            src="https://i.pinimg.com/736x/f6/f4/b4/f6f4b4b6e73f625589d09afe40d46f37.jpg">
+                        <img class="carousel-img"
+                            src="https://i.pinimg.com/736x/0e/be/fc/0ebefc97062a0619d625050506b9c834.jpg">
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- WESTERN COLLECTION HERO -->
+    <section class="modva-hero container max-wrapper py-5 text-center">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <p class="small-heading">MODVA Exclusive</p>
+                <h1 class="main-heading">ELEGANT WESTERN COLLECTION</h1>
+                <p class="description">
+                    Discover our curated edit of timeless western wear — flowing dresses, soft hues & modern silhouettes.
+                </p>
+                <a href="categories.html" class="btn shop-btn btn-dark px-4 py-2">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT COLLECTION GRID -->
+    <section class="container max-wrapper my-5">
+        <h1 class="text-center mb-4 fw-bold">Our Collection</h1>
+        <div class="row" id="product-grid"></div>
+    </section>
+
+    <!-- ABOUT BOX -->
+    <section class="container max-wrapper text-center mt-5 py-5 mb-4 about-box">
+        <h2 class="fw-bold mb-3">About MODVA</h2>
+        <p class="lead text-muted">
+            MODVA isn't just fashion — it's a lifestyle rooted in clean silhouettes and modern elegance.
+        </p>
+    </section>
+
+    <!-- WHY CHOOSE -->
+    <section class="container max-wrapper my-5 py-5 mb-4 about-box">
+        <h2 class="text-center mb-4 fw-bold">Why Choose MODVA?</h2>
+
+        <div class="row text-center">
+            <div class="col-md-4 mb-4"><h5>✨ Minimal Meets Bold</h5><p>Effortless & elegant.</p></div>
+            <div class="col-md-4 mb-4"><h5>🌿 Conscious Crafting</h5><p>Ethically made fabrics.</p></div>
+            <div class="col-md-4 mb-4"><h5>🚚 Fast Delivery</h5><p>Doorstep delivery across India.</p></div>
+        </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="container max-wrapper my-5 text-center py-5 mb-4 about-box">
+        <h3 class="fw-bold">“Fashion is art, and you are the canvas.”</h3>
+        <p class="text-muted">Let MODVA paint your story, one outfit at a time.</p>
+    </section>
+
+    <!-- FOOTER (NO CHANGE MADE) -->
+    <footer class="bg-light pt-5 pb-3 border-top mt-5 w-100">
+        <div class="container px-5">
+            <div class="row gy-4">
+
+                <div class="col-12 col-md-3">
+                    <h5 class="fw-bold mb-3">About MODVA</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted">About Us</a></li>
+                        <li><a href="#" class="text-muted">Culture</a></li>
+                        <li><a href="#" class="text-muted">Blog</a></li>
+                        <li><a href="#" class="text-muted">Careers</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-3">
+                    <h5 class="fw-bold mb-3">For MODVA</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted">Community</a></li>
+                        <li><a href="#" class="text-muted">Verified Users</a></li>
+                        <li><a href="#" class="text-muted">Blogger Help</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-3">
+                    <h5 class="fw-bold mb-3">For Shops</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-muted">Add Shop</a></li>
+                        <li><a href="#" class="text-muted">Claim Your Listing</a></li>
+                        <li><a href="#" class="text-muted">Business App</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-3">
+                    <h5 class="fw-bold mb-3">Follow Us</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-dark fs-5"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-dark fs-5"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-dark fs-5"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="text-dark fs-5"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="my-4">
+
+            <div class="text-center text-muted small">
+                <p>&copy; 2023 MODVA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init();</script>
+
+    <!-- App -->
+    <script src="app.js"></script>
+</body>
+
+</html>
+https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuHX2vVlZRQX3uaNZCUNTJMOgB-kt3N5hipg&s

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MODVA-Contact</title>
+    <!-- favicon -->
+    <link rel="shortcut icon" href="Western Images/MODVA_Logo-removebg-preview.png" type="image/x-icon">
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+    <!-- aos -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Header Starts Here -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top shadow-sm">
+    <div class="container max-wrapper">
+        <a class="navbar-brand" href="index.html">
+            <span class="brand-name">MODVA</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarSupportedContent">
+            <ul class="navbar-nav me-4 ms-4 text-center gap-lg-3">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link active" href="categories.html">Explore</a></li>
+                <li class="nav-item"><a class="nav-link active" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <!-- Header Ends -->
+
+    <!-- Contact Content -->
+    <div class="contact-container">
+        <div class="contact-grid">
+            <!-- Contact Form -->
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form id="contactForm">
+                    <div class="input-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="subject">Concern</label>
+                        <select id="subject" required>
+                            <option value="" disabled selected>Select a concern</option>
+                            <option value="support">Promotions & Discount Codest</option>
+                            <option value="restaurant">Returns & Exchanges</option>
+                            <option value="technical">Payment & Billing Issues</option>
+                            <option value="feedback">Feedback/Suggestions</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" placeholder="How can we help you?" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="contact-info">
+                <h2>Contact Information</h2>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Our Office</h3>
+                        <p>MODVA Headquarters<br>Biblioteksgatan <br>Stockholm 1211146 , Sweden</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Phone Number</h3>
+                        <p>General Inquiries: <a href="tel:+911234567890">+46 123 456 7890</a><br>
+                            Support: <a href="tel:+911234567891">+46 123 456 7891</a></p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Email Address</h3>
+                        <p>Customer Support: <a href="mailto:support@MODVA.com">support@MODVA.com</a><br>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Working Hours</h3>
+                        <p>Monday - Friday: 9:00 AM - 8:00 PM<br>
+                            Saturday: 10:00 AM - 6:00 PM<br>
+                            Sunday: Closed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Map Section -->
+        <div class="map-section">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2000.0000000000002!2d18.0634!3d59.3348!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465f9d6d5f1d8aab%3A0x7c7c7c7c7c7c7c7c!2sBiblioteksgatan%2012%2C%20111%2046%20Stockholm%2C%20Sweden!5e0!3m2!1sen!2sse!4v1689770000000!5m2!1sen!2sse"
+                allowfullscreen="" loading="lazy"></iframe>
+        </div>
+
+        <!-- Footer -->
+        <footer class="bg-light pt-5 pb-3 border-top mt-5 w-100 overflow-hidden">
+            <div class="container px-5">
+                <div class="row gy-4">
+                    <!-- About -->
+                    <div class="col-12 col-md-3">
+                        <h5 class="fw-bold mb-3">About MODVA</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-muted text-decoration-none d-block mb-2">About Us</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Culture</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Blog</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Careers</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Contact</a></li>
+                        </ul>
+                    </div>
+                    <!-- For MODVA -->
+                    <div class="col-12 col-md-3">
+                        <h5 class="fw-bold mb-3">For MODVA</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Community</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Verified Users</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Blogger Help</a></li>
+                        </ul>
+                    </div>
+                    <!-- For Shops -->
+                    <div class="col-12 col-md-3">
+                        <h5 class="fw-bold mb-3">For Shops</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Add Shop</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Claim Your Listing</a>
+                            </li>
+                            <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Business App</a></li>
+                            <li><a href="#" class="text-muted text-decoration-none d-block mb-2">Products for
+                                    Businesses</a></li>
+                        </ul>
+                    </div>
+                    <!-- Follow Us -->
+                    <div class="col-12 col-md-3">
+                        <h5 class="fw-bold mb-3">Follow Us</h5>
+                        <div class="d-flex gap-3">
+                            <a href="https://www.facebook.com/" class="text-dark fs-5"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="https://x.com/?lang=en" class="text-dark fs-5"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.instagram.com/" class="text-dark fs-5"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="https://www.youtube.com/" class="text-dark fs-5"><i class="fab fa-youtube"></i></a>
+                            <a href="linkedin.com" class="text-dark fs-5"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <hr class="my-4" />
+                <!-- Rights -->
+                <div class="text-center text-muted small">
+                    <p class="mb-1">&copy; 2023 MODVA. All rights reserved.</p>
+                    <p class="mb-0">
+                        By continuing past this page, you agree to our
+                        <a href="#" class="text-decoration-underline text-muted">Terms of Service</a>,
+                        <a href="#" class="text-decoration-underline text-muted">Cookie Policy</a>,
+                        <a href="#" class="text-decoration-underline text-muted">Privacy Policy</a> and
+                        <a href="#" class="text-decoration-underline text-muted">Content Policies</a>.
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- bootstrap link -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+            crossorigin="anonymous"></script>
+        <!-- AOS -->
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+            AOS.init();
+        </script>
+        <!-- App  -->
+        <script src="app.js"></script>
+
+
+</body>
+
+</html>
